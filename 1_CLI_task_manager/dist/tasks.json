@@ -7,11 +7,11 @@
   {
     "id": 2,
     "title": "File organizer CLI",
-    "complete": false
+    "complete": true
   },
   {
     "id": 3,
-    "title": "Log Analyzer",
+    "title": "Directory Size Analyzer",
     "complete": false
   },
   {
