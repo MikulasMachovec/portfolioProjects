@@ -1,1 +1,152 @@
-[]
+[
+  {
+    "id": 1,
+    "title": "CLI Task Manager",
+    "complete": true
+  },
+  {
+    "id": 2,
+    "title": "File organizer CLI",
+    "complete": false
+  },
+  {
+    "id": 3,
+    "title": "Log Analyzer",
+    "complete": false
+  },
+  {
+    "id": 4,
+    "title": "Password Manager CLI",
+    "complete": false
+  },
+  {
+    "id": 5,
+    "title": "Concurrent Downloader",
+    "complete": false
+  },
+  {
+    "id": 6,
+    "title": "Blog Backend",
+    "complete": false
+  },
+  {
+    "id": 7,
+    "title": "Library Managment System",
+    "complete": false
+  },
+  {
+    "id": 8,
+    "title": "Expense Tracker Api",
+    "complete": false
+  },
+  {
+    "id": 9,
+    "title": "Inventory system",
+    "complete": false
+  },
+  {
+    "id": 10,
+    "title": "Url Shortener",
+    "complete": false
+  },
+  {
+    "id": 11,
+    "title": "Full E-commerce Api",
+    "complete": false
+  },
+  {
+    "id": 12,
+    "title": "Social Network Api",
+    "complete": false
+  },
+  {
+    "id": 13,
+    "title": "Task Managment System",
+    "complete": false
+  },
+  {
+    "id": 14,
+    "title": "Notification System",
+    "complete": false
+  },
+  {
+    "id": 15,
+    "title": "File Storage Api",
+    "complete": false
+  },
+  {
+    "id": 16,
+    "title": "Distributed Task Queue",
+    "complete": false
+  },
+  {
+    "id": 17,
+    "title": "Email Notification Service",
+    "complete": false
+  },
+  {
+    "id": 18,
+    "title": "Async Web Scraper",
+    "complete": false
+  },
+  {
+    "id": 19,
+    "title": "Real-Time Chat Backend",
+    "complete": false
+  },
+  {
+    "id": 20,
+    "title": "Job Processing System",
+    "complete": false
+  },
+  {
+    "id": 21,
+    "title": "Api gateway",
+    "complete": false
+  },
+  {
+    "id": 22,
+    "title": "Microservice E-commerce",
+    "complete": false
+  },
+  {
+    "id": 23,
+    "title": "Api key platform",
+    "complete": false
+  },
+  {
+    "id": 24,
+    "title": "Event-driven System",
+    "complete": false
+  },
+  {
+    "id": 25,
+    "title": "Search engine backend",
+    "complete": false
+  },
+  {
+    "id": 26,
+    "title": "Multi-tenant SaaS Backend ",
+    "complete": false
+  },
+  {
+    "id": 27,
+    "title": "OAuth2 provider",
+    "complete": false
+  },
+  {
+    "id": 28,
+    "title": "Scalable Chat backend",
+    "complete": false
+  },
+  {
+    "id": 29,
+    "title": "Recommendation System",
+    "complete": false
+  },
+  {
+    "id": 30,
+    "title": "SaaS Backend Boilerplate",
+    "complete": false
+  }
+]
